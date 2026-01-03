@@ -1,0 +1,19 @@
+.ca-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  color: white;
+}
+
+.ca-container select {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.chart-box {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 25px;
+}
